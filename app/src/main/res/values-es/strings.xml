@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pt3_Pitan_Larisa</string>
+    <string name="buttones">Reiniciar contadores</string>
+
+    <string name="onCreate_count">onCreate(): se ha ejecutado %1$d veces</string>
+    <string name="onStart_count">onStart(): se ha ejecutado %1$d veces</string>
+    <string name="onRestart_count">onRestart(): se ha ejecutado %1$d veces</string>
+    <string name="onResume_count">onResume(): se ha ejecutado %1$d veces</string>
+    <string name="onPause_count">onPause(): se ha ejecutado %1$d veces</string>
+    <string name="onStop_count">onStop(): se ha ejecutado %1$d veces</string>
+    <string name="onDestroy_count">onDestroy(): se ha ejecutado %1$d veces</string>
+
+    <string name="counters_reset">Contadores reiniciados correctamente</string>
+</resources>

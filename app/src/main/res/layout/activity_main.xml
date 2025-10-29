@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+   >
+
+   <LinearLayout
+       android:orientation="vertical"
+       android:layout_width="match_parent"
+       android:layout_height="match_parent"
+       android:padding="16dp"
+       android:gravity="center">
+
+
+       <TextView
+           android:id="@+id/_OnCreate"
+           android:layout_width="wrap_content"
+           android:layout_height="wrap_content"
+           android:layout_marginBottom="80px"
+           android:text="OnCreate se ha ejecutado 0 veces" />
+       <TextView
+           android:id="@+id/_OnResume"
+           android:layout_width="wrap_content"
+           android:layout_height="wrap_content"
+           android:text="OnResume se ha ejecutado 0 veces"
+           android:layout_marginBottom="80px" />
+       <TextView
+           android:layout_width="wrap_content"
+           android:layout_height="wrap_content"
+           android:id="@+id/_OnStart"
+           android:text="OnStart se ha ejecutado 0 veces"
+           android:layout_marginBottom="80px"
+           />
+
+       <TextView
+           android:layout_width="wrap_content"
+           android:layout_height="wrap_content"
+           android:id="@+id/_OnRestart"
+           android:text="OnRestart se ha ejecutado 0 veces"
+           android:layout_marginBottom="80px"
+           />
+
+       <TextView
+           android:layout_width="wrap_content"
+           android:layout_height="wrap_content"
+           android:id="@+id/_OnStop"
+           android:text="OnStop se ha ejecutado 0 veces"
+           android:layout_marginBottom="80px"
+           />
+       <TextView
+           android:layout_width="wrap_content"
+           android:layout_height="wrap_content"
+           android:id="@+id/_OnPause"
+           android:text="OnPause se ha ejecutado 0 veces"
+           android:layout_marginBottom="80px"
+           />
+
+       <TextView
+           android:layout_width="wrap_content"
+           android:layout_height="wrap_content"
+           android:id="@+id/_OnDestroy"
+           android:text="OnDestroy se ha ejecutado 0 veces"
+           android:layout_marginBottom="80px"
+           />
+
+       <Button
+           android:id="@+id/btnReset"
+           android:layout_width="wrap_content"
+           android:layout_height="wrap_content"
+           android:text="@string/buttones" />
+
+
+   </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

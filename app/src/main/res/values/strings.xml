@@ -1,0 +1,14 @@
+<resources>
+    sources>
+    <string name="app_name">Pt3_Pitan_Larisa</string>
+    <string name="buttones">Reset counters</string>
+    <string name="onCreate_count">onCreate(): has been executed %1$d times</string>
+    <string name="onStart_count">onStart(): has been executed %1$d times</string>
+    <string name="onRestart_count">onRestart(): has been executed %1$d times</string>
+    <string name="onResume_count">onResume(): has been executed %1$d times</string>
+    <string name="onPause_count">onPause(): has been executed %1$d times</string>
+    <string name="onStop_count">onStop(): has been executed %1$d times</string>
+    <string name="onDestroy_count">onDestroy(): has been executed %1$d times</string>
+
+    <string name="counters_reset">Counters reset successfully</string>
+</resources>
